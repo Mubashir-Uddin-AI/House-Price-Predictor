@@ -71,5 +71,4 @@ Instead of overwhelming the user with 80+ inputs, the app utilizes the power of 
  ┣ 📜 house_price_model.pkl                    # Serialized ML Pipeline
  ┣ 📜 model_columns.pkl                        # Serialized Training Columns for Imputation
  ┣ 📜 train.csv                                # Raw Training Data
- ┣ 📜 output_report.html                       # Comprehensive EDA Report
  ┗ 📜 README.md                                # Project Documentation
